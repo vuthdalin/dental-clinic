@@ -1,0 +1,21 @@
+@import "tailwindcss";
+.Header ul li:hover{
+  color: black
+}
+.Header button:hover{
+  background-color:#22d3ee;
+  color: white;
+  transition: 0.3s ease-in-out;
+}
+.RecentNew .ColorOverlay{
+  background-image: linear-gradient(to right, #1bc4e3, #11c6dd, #12c7d7, #1cc8d0, #29c9c8);
+  opacity: 0.8;
+}
+.Testimonials .ColorOverlay,.Appointment .ColorOverlay,.AboutUs .ColorOverlay,.OurTeam .ColorOverlay,.FAQ .ColorOverlay,.blogDetail .ColorOverlay{
+  background-image: linear-gradient(to right, #1bc4e3, #11c6dd, #12c7d7, #1cc8d0, #29c9c8);
+  opacity: 0.8;
+}
+.Appointment .ColorOverlay{
+  background-image: linear-gradient(to right, #1bc4e3, #11c6dd, #12c7d7, #1cc8d0, #29c9c8);
+  opacity: 0.7;
+}
